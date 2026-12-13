@@ -280,10 +280,14 @@ capture is missing. The post-hoc review is what surfaced it.
 - [`evidence/run-index.json`](evidence/run-index.json): one row per pilot pair -
   run ID, experiment ID, pair ID, arm scores, eligibility failures, wall time,
   tokens, and SHA-256 of `machine-scores.json` and `report.json`.
+- [`evidence/run-reports/`](evidence/run-reports/): the sealed aggregate report
+  for each of the 18 runs (arm aggregates, pair results, limitations).
 - [`analysis/scores.md`](analysis/scores.md): full per-run score and efficiency
   detail.
 - [`analysis/visual-review.md`](analysis/visual-review.md): visual review
   analysis and capture inventory.
+- [`analysis/human-review-guide.md`](analysis/human-review-guide.md): what to
+  inspect in the finished arm outputs and which observations are already known.
 - [`methodology/environment.md`](methodology/environment.md): executor,
   versions, and revisions.
 - Sealed evidence is retained in the benchmark run store: each run's
