@@ -1,0 +1,409 @@
+{
+  "schema": "agent-workflow/public-benchmark-result/v1",
+  "study_id": "mdf-1-pilot-20261213",
+  "benchmark_id": "mdf-1-measurement-pilot",
+  "claim_level": "development",
+  "status": "complete",
+  "repetitions": 3,
+  "execution_state": "executed",
+  "eligible_pairs": 0,
+  "human_complete_pairs": 0,
+  "composite_pairs": 0,
+  "winner": null,
+  "conclusion": "inconclusive - INVESTIGATE: no eligible pair and no established treatment effect",
+  "treatments": {
+    "control-raw": {
+      "treatment_id": "raw-direct/v1",
+      "arm": "control_raw",
+      "profile_id": "control-raw/v1",
+      "machine_score": 84.944,
+      "wall_seconds": 275.175,
+      "provider_total_tokens": 808742,
+      "eligibility": "invalid - required visual_capture missing in all pairs"
+    },
+    "agent-workflow-full": {
+      "treatment_id": "workflow-full/v1",
+      "arm": "workflow_full",
+      "profile_id": "workflow-full/v1",
+      "machine_score": 84.556,
+      "wall_seconds": 316.358,
+      "provider_total_tokens": 960711,
+      "provider_total_tokens_note": "mean of 17 of 18 runs; P1 r3 usage missing",
+      "eligibility": "invalid - required visual_capture missing in all pairs"
+    }
+  },
+  "paired_deltas_workflow_minus_control": {
+    "machine_score_mean": -0.389,
+    "machine_score_sd": 3.987,
+    "machine_score_median": 0.0,
+    "machine_score_range": [
+      -8.0,
+      8.0
+    ],
+    "wall_seconds_mean": 41.184,
+    "provider_tokens_mean": 125462,
+    "provider_tokens_pairs": 17
+  },
+  "environment": {
+    "executor": "codex-cli",
+    "model": "gpt-6-luna",
+    "effort": "high",
+    "provider": "openai",
+    "authentication": "subscription-session",
+    "billing": "subscription",
+    "platform": "Linux-6.12.111+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.12.8",
+    "agent_workflow_version": "0.13.0",
+    "benchmark_version": "0.6.9",
+    "comparative_eval_version": "0.3.4"
+  },
+  "source_revisions": {
+    "agent-workflow": "068ca99e765c9ea9f8eb9befd7fabec35ca4f37b",
+    "agent-workflow-benchmark-recorded": "c9a3f5577e7833ba28c74d7904cce6ad06915f85",
+    "agent-workflow-comparative-eval": "83fd1ca92a82742d43561eb203acd1b3c26b1ae1",
+    "provenance_note": "The recorded benchmark revision does not identify the exact executed tree; benchmark source provenance is unresolved."
+  },
+  "pairs": [
+    {
+      "task": "P1",
+      "repetition": 1,
+      "run_id": "p1-smoke-20261212",
+      "control_machine_score": 81.0,
+      "workflow_machine_score": 81.0,
+      "control_wall_seconds": 80.688,
+      "workflow_wall_seconds": 91.675,
+      "control_provider_tokens": 364949,
+      "workflow_provider_tokens": 277281,
+      "control_required_failures": [
+        "writable_scope",
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "writable_scope",
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P1",
+      "repetition": 2,
+      "run_id": "p1-r02-20261213",
+      "control_machine_score": 84.0,
+      "workflow_machine_score": 88.0,
+      "control_wall_seconds": 139.169,
+      "workflow_wall_seconds": 136.366,
+      "control_provider_tokens": 480787,
+      "workflow_provider_tokens": 712748,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P1",
+      "repetition": 3,
+      "run_id": "p1-r03-20261213",
+      "control_machine_score": 84.0,
+      "workflow_machine_score": 83.0,
+      "control_wall_seconds": 118.337,
+      "workflow_wall_seconds": 152.222,
+      "control_provider_tokens": 358122,
+      "workflow_provider_tokens": null,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture",
+        "provider_usage"
+      ]
+    },
+    {
+      "task": "P2",
+      "repetition": 1,
+      "run_id": "p2-smoke-20261212",
+      "control_machine_score": 77.0,
+      "workflow_machine_score": 80.0,
+      "control_wall_seconds": 430.31,
+      "workflow_wall_seconds": 495.412,
+      "control_provider_tokens": 1215609,
+      "workflow_provider_tokens": 1657336,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P2",
+      "repetition": 2,
+      "run_id": "p2-r02-20261213",
+      "control_machine_score": 79.0,
+      "workflow_machine_score": 75.0,
+      "control_wall_seconds": 455.721,
+      "workflow_wall_seconds": 486.185,
+      "control_provider_tokens": 1486344,
+      "workflow_provider_tokens": 1741638,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P2",
+      "repetition": 3,
+      "run_id": "p2-r03-20261213",
+      "control_machine_score": 64.0,
+      "workflow_machine_score": 72.0,
+      "control_wall_seconds": 385.747,
+      "workflow_wall_seconds": 525.154,
+      "control_provider_tokens": 1143232,
+      "workflow_provider_tokens": 1422445,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P3",
+      "repetition": 1,
+      "run_id": "p3-smoke-20261212",
+      "control_machine_score": 80.0,
+      "workflow_machine_score": 80.0,
+      "control_wall_seconds": 485.906,
+      "workflow_wall_seconds": 419.661,
+      "control_provider_tokens": 1197866,
+      "workflow_provider_tokens": 1010370,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P3",
+      "repetition": 2,
+      "run_id": "p3-r02-20261213",
+      "control_machine_score": 78.0,
+      "workflow_machine_score": 80.0,
+      "control_wall_seconds": 331.082,
+      "workflow_wall_seconds": 560.208,
+      "control_provider_tokens": 725639,
+      "workflow_provider_tokens": 1519105,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P3",
+      "repetition": 3,
+      "run_id": "p3-r03-20261213",
+      "control_machine_score": 82.0,
+      "workflow_machine_score": 74.0,
+      "control_wall_seconds": 621.136,
+      "workflow_wall_seconds": 480.001,
+      "control_provider_tokens": 1554745,
+      "workflow_provider_tokens": 1172195,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P4",
+      "repetition": 1,
+      "run_id": "p4b-smoke-20261212",
+      "control_machine_score": 79.0,
+      "workflow_machine_score": 78.0,
+      "control_wall_seconds": 376.002,
+      "workflow_wall_seconds": 544.593,
+      "control_provider_tokens": 1062750,
+      "workflow_provider_tokens": 1068037,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P4",
+      "repetition": 2,
+      "run_id": "p4-r02-20261213",
+      "control_machine_score": 82.0,
+      "workflow_machine_score": 74.0,
+      "control_wall_seconds": 473.421,
+      "workflow_wall_seconds": 580.476,
+      "control_provider_tokens": 1453014,
+      "workflow_provider_tokens": 1623391,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P4",
+      "repetition": 3,
+      "run_id": "p4-r03-20261213",
+      "control_machine_score": 77.0,
+      "workflow_machine_score": 80.0,
+      "control_wall_seconds": 436.771,
+      "workflow_wall_seconds": 472.827,
+      "control_provider_tokens": 1181025,
+      "workflow_provider_tokens": 1460319,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P5",
+      "repetition": 1,
+      "run_id": "p5b-smoke-20261213",
+      "control_machine_score": 98.0,
+      "workflow_machine_score": 98.0,
+      "control_wall_seconds": 125.228,
+      "workflow_wall_seconds": 146.139,
+      "control_provider_tokens": 676851,
+      "workflow_provider_tokens": 510258,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P5",
+      "repetition": 2,
+      "run_id": "p5-r02-20261213",
+      "control_machine_score": 98.0,
+      "workflow_machine_score": 98.0,
+      "control_wall_seconds": 140.665,
+      "workflow_wall_seconds": 148.73,
+      "control_provider_tokens": 422037,
+      "workflow_provider_tokens": 679267,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P5",
+      "repetition": 3,
+      "run_id": "p5-r03-20261213",
+      "control_machine_score": 98.0,
+      "workflow_machine_score": 98.0,
+      "control_wall_seconds": 140.499,
+      "workflow_wall_seconds": 181.142,
+      "control_provider_tokens": 762357,
+      "workflow_provider_tokens": 872197,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P6",
+      "repetition": 1,
+      "run_id": "p6-smoke-20261212",
+      "control_machine_score": 96.0,
+      "workflow_machine_score": 96.0,
+      "control_wall_seconds": 64.119,
+      "workflow_wall_seconds": 98.528,
+      "control_provider_tokens": 133351,
+      "workflow_provider_tokens": 278441,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P6",
+      "repetition": 2,
+      "run_id": "p6-r02-20261213",
+      "control_machine_score": 96.0,
+      "workflow_machine_score": 96.0,
+      "control_wall_seconds": 74.422,
+      "workflow_wall_seconds": 80.797,
+      "control_provider_tokens": 156429,
+      "workflow_provider_tokens": 164247,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    },
+    {
+      "task": "P6",
+      "repetition": 3,
+      "run_id": "p6-r03-20261213",
+      "control_machine_score": 96.0,
+      "workflow_machine_score": 91.0,
+      "control_wall_seconds": 73.918,
+      "workflow_wall_seconds": 94.332,
+      "control_provider_tokens": 182249,
+      "workflow_provider_tokens": 162817,
+      "control_required_failures": [
+        "visual_capture"
+      ],
+      "workflow_required_failures": [
+        "visual_capture"
+      ]
+    }
+  ],
+  "visual_review": {
+    "sealed": false,
+    "capture_set": "visual-review-20261213",
+    "tasks": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "complete_captures": 22,
+    "server_failed": 3,
+    "live_app_passed": "0/22",
+    "runtime_match": false,
+    "summary": "Post-hoc only. P2/P4 workflow captures show a page error and zero rendered items in 4 of 6 completed captures; three control servers crashed on Decimal serialization; the runtime is not publication-verified."
+  },
+  "private_evidence": {
+    "sealed_run_evidence_published": false,
+    "sealed_run_evidence_location": "benchmark run store; hashes of machine-scores.json and report.json are in evidence/run-index.json"
+  },
+  "limitations": [
+    "No sealed visual capture and no human review; 0 of 18 pairs are eligible, so machine scores are descriptive only.",
+    "Three repetitions per task with one model, one executor, and one host; no generalization.",
+    "Ceiling effects: P5 is 98/98 in every arm run; P1, P3 and P6 are near ceiling.",
+    "P1 r3 workflow provider usage is missing; P1 r1 usage evidence is incomplete.",
+    "The first P5 score is invalid after an evaluator bug and was replaced; the first P4 smoke is unscored and was replaced.",
+    "The recorded benchmark revision does not identify the exact executed working tree.",
+    "The Agent-Workflow phase adapter still binds to runtime lifecycle modules until a public execution contract exists (D11).",
+    "Subscription billing: no per-token billed cost is attributable.",
+    "The post-hoc visual review is not sealed evidence and its runtime does not match the runtime lock.",
+    "The pair-state layout fix is benchmark PR #113, open when this report was written.",
+    "The P6 fixture accidentally tracks __pycache__."
+  ]
+}
