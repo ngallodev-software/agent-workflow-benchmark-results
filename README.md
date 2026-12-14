@@ -59,6 +59,7 @@ instrument -> benchmark -> diagnose -> optimize -> re-benchmark
 | BM3 | `structured-direct/v1` vs `agent-workflow-full/v1` | Execution complete; visual/human review pending | Isolate lifecycle/orchestration overhead from structured prompt discipline |
 | BM4 | `structured-direct/v1` vs `agent-workflow-bm4/v1` | One eligible pair; descriptive development result | Measure early context/execution optimization effects |
 | BM5 | `structured-direct/v1` vs `agent-workflow-bm5/v1` | One eligible pair; awaiting human review | Measure steering-first lifecycle and later execution/context optimizations |
+| MDF-1 pilot | `raw-direct/v1` vs `workflow-full/v1` across P1–P6 | 18 paired runs; 0 eligible pairs; **inconclusive** | Validate the measurement foundation and estimate run-to-run variance |
 | Routing semantic v1 | deterministic routing control vs bounded TypeSafe/Jev evidence | **Complete; 120-case P3-verified public result** | Measure correctness, calibration, reliability, and request overhead for the three live routing seams |
 
 ## Current paired measurements
@@ -101,6 +102,7 @@ historical/round2/    sanitized historical baseline
 bm3/                  BM3 task, outputs, metrics, analysis, qualification evidence
 bm4/                  BM4 task, outputs, metrics, analysis, qualification evidence
 bm5/                  BM5 task, outputs, metrics, analysis, qualification evidence
+mdf-1-pilot-20261213/  measurement pilot: paired scores, eligibility, post-hoc visual review
 comparative-eval/      bounded decision-study methodology, status, and future results
 schema/               public result metadata schema
 ```
